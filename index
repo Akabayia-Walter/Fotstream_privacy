@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – FotStream</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0a0e1a;
+      --surface: #111827;
+      --border: #1e2d40;
+      --accent: #00d4ff;
+      --accent2: #00ff9d;
+      --text: #e2e8f0;
+      --muted: #64748b;
+      --heading: #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,212,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,212,255,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      top: -200px;
+      right: -200px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0,212,255,0.08) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 60px 24px 100px;
+    }
+
+    header {
+      margin-bottom: 64px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(0,212,255,0.1);
+      border: 1px solid rgba(0,212,255,0.25);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1.1;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .meta { color: var(--muted); font-size: 14px; font-weight: 300; }
+
+    .section {
+      margin-bottom: 32px;
+      padding: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      position: relative;
+      overflow: hidden;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--accent), var(--accent2));
+      border-radius: 3px 0 0 3px;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section:nth-child(1) { animation-delay: 0.05s; }
+    .section:nth-child(2) { animation-delay: 0.10s; }
+    .section:nth-child(3) { animation-delay: 0.15s; }
+    .section:nth-child(4) { animation-delay: 0.20s; }
+    .section:nth-child(5) { animation-delay: 0.25s; }
+    .section:nth-child(6) { animation-delay: 0.30s; }
+    .section:nth-child(7) { animation-delay: 0.35s; }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+    }
+
+    p { color: var(--text); margin-bottom: 12px; font-weight: 300; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { list-style: none; padding: 0; margin: 0; }
+
+    ul li {
+      padding: 8px 0 8px 20px;
+      position: relative;
+      color: var(--text);
+      font-weight: 300;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 13px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,212,255,0.3);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--accent); }
+
+    .chip-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+
+    .chip {
+      background: rgba(0,255,157,0.08);
+      border: 1px solid rgba(0,255,157,0.2);
+      color: var(--accent2);
+      font-size: 13px;
+      font-weight: 400;
+      padding: 6px 14px;
+      border-radius: 100px;
+    }
+
+    .highlight-box {
+      background: rgba(0,255,157,0.05);
+      border: 1px solid rgba(0,255,157,0.15);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-top: 12px;
+      color: var(--accent2);
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 300;
+    }
+
+    footer strong { color: var(--accent); font-weight: 500; }
+
+    @media (max-width: 600px) {
+      .section { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <header>
+      <div class="badge">Legal</div>
+      <h1>Privacy Policy<br/><span>FotStream</span></h1>
+      <p class="meta">Effective date: March 20, 2026 &nbsp;·&nbsp; Last updated: March 20, 2026</p>
+    </header>
+
+    <div class="section">
+      <h2>1. Introduction</h2>
+      <p>Welcome to <strong>FotStream</strong>. This Privacy Policy explains how our Android application handles your information. We are committed to protecting your privacy and being fully transparent about our practices.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Information We Collect</h2>
+      <p><strong>FotStream does not collect, store, or share any personal information from its users.</strong></p>
+      <div class="highlight-box">
+        ✓ No account registration &nbsp;·&nbsp; No personal data stored &nbsp;·&nbsp; No user tracking by us
+      </div>
+      <p style="margin-top:14px;">However, third-party services integrated into the app may collect certain data independently, as described in their own privacy policies.</p>
+    </div>
+
+    <div class="section">
+      <h2>3. Third-Party Services</h2>
+      <p>FotStream uses the following third-party services which may collect data independently:</p>
+      <div class="chip-row">
+        <span class="chip">Google AdMob</span>
+        <span class="chip">Google Play Services</span>
+        <span class="chip">Firebase (Google)</span>
+      </div>
+      <p style="margin-top:16px;">These services are governed by their own privacy policies. Please review <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for full details.</p>
+    </div>
+
+    <div class="section">
+      <h2>4. Advertising (Google AdMob)</h2>
+      <p>FotStream displays advertisements powered by <strong>Google AdMob</strong>. AdMob may collect and use the following to serve ads:</p>
+      <ul>
+        <li>Device advertising identifier (Ad ID)</li>
+        <li>Approximate location (country/region level)</li>
+        <li>App interaction data for ad relevance</li>
+      </ul>
+      <p style="margin-top:12px;">You can opt out of personalised ads via your device settings:</p>
+      <p><em>Settings → Google → Ads → Opt out of Ads Personalisation</em></p>
+    </div>
+
+    <div class="section">
+      <h2>5. Children's Privacy</h2>
+      <p>FotStream is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has been exposed to inappropriate data practices through our app, please contact us immediately.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Continued use of FotStream after changes are posted constitutes your acceptance of the updated policy.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions or concerns about this Privacy Policy, please reach out to us at:</p>
+      <p><a href="mailto:privacy@fotstream.com">privacy@fotstream.com</a></p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 <strong>FotStream</strong>. All rights reserved.</p>
+      <p style="margin-top:8px;">This privacy policy applies to the FotStream Android application.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
